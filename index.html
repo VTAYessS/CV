@@ -58,16 +58,6 @@
       cursor: pointer;
     }
 
-    [contenteditable="true"] {
-      outline: 1px dashed rgba(197, 155, 95, 0.65);
-      outline-offset: 2px;
-      border-radius: 4px;
-    }
-
-    [contenteditable="true"]:focus {
-      outline: 2px solid var(--gold);
-      background-color: rgba(197, 155, 95, 0.08);
-    }
 
     /* ==========================================================================
        2. HEADER STICKY & NAVIGATION
@@ -848,8 +838,8 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="brand-block">
-        <span class="brand-name" data-editable="" contenteditable="true">Vincent Tabare</span>
-        <span class="brand-role" data-editable="" contenteditable="true">Senior Product Owner &amp; Product Manager</span>
+        <span class="brand-name">Vincent Tabare</span>
+        <span class="brand-role">Senior Product Owner &amp; Product Manager</span>
       </div>
 
       <nav class="nav-links" aria-label="Navigation principale">
@@ -861,9 +851,6 @@
       </nav>
 
       <div class="header-actions no-print">
-        <input type="file" id="photoInput" accept="image/*" hidden="">
-        <button type="button" class="btn-action" id="btnChangePhoto">Changer photo</button>
-        <button type="button" class="btn-action is-active" id="btnToggleEdit" aria-pressed="true">Édition active</button>
         <button type="button" class="btn-action btn-primary" id="btnExportPdf">Exporter PDF</button>
       </div>
     </div>
